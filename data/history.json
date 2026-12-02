@@ -1,5 +1,66 @@
 [
   {
+    "month": "2026-11",
+    "ranking": [
+      {
+        "id": "IR",
+        "rs": 0.036586,
+        "signal": "Buy"
+      },
+      {
+        "id": "JE",
+        "rs": 0.035387,
+        "signal": "Buy"
+      },
+      {
+        "id": "IE",
+        "rs": 0.003866,
+        "signal": "Buy"
+      },
+      {
+        "id": "JB",
+        "rs": -0.002566,
+        "signal": "Buy"
+      },
+      {
+        "id": "IB",
+        "rs": -0.013117,
+        "signal": "Sell"
+      },
+      {
+        "id": "EB",
+        "rs": -0.016299,
+        "signal": "Sell"
+      },
+      {
+        "id": "EE",
+        "rs": -0.048749,
+        "signal": "Sell"
+      },
+      {
+        "id": "JR",
+        "rs": -0.105601,
+        "signal": "Sell"
+      }
+    ],
+    "portfolio": [
+      {
+        "id": "IR",
+        "weight": 0.5
+      },
+      {
+        "id": "JE",
+        "weight": 0.5
+      }
+    ],
+    "sells": [
+      "IE"
+    ],
+    "buys": [
+      "IR"
+    ]
+  },
+  {
     "month": "2026-10",
     "ranking": [
       {
